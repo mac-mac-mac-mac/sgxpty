@@ -11,13 +11,13 @@
     "fiftyTwoWeekHigh": 0.26,
     "volume": 1505000,
     "shortName": "Acro HTrust USD",
-    "dpuTtm": 0.0040957,
+    "dpuTtm": 0.0040948,
     "dpuFreq": 2,
     "dpuGrowth": null,
     "distributionStatus": "active",
     "lastExDate": "2026-03-05",
     "payYears": 5,
-    "yield": 2.1221,
+    "yield": 2.1216,
     "dpuCheck": "ok",
     "dpuTtmYahoo": 0.004,
     "nav": 0.675,
@@ -25,7 +25,7 @@
     "gearing": 43.19,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 2,
-    "fetchedAt": "2026-12-31T17:25:23.554Z"
+    "fetchedAt": "2027-01-01T17:38:27.640Z"
   },
   "O5RU": {
     "price": 1.33,
@@ -53,7 +53,7 @@
     "gearing": 38.22,
     "gearingAsAt": "2026-09-30",
     "yahooYield": 7.4074,
-    "fetchedAt": "2026-12-31T17:25:26.865Z"
+    "fetchedAt": "2027-01-01T17:38:31.180Z"
   },
   "M1GU": {
     "price": 0.49,
@@ -81,7 +81,7 @@
     "gearing": 39.27,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 7.9592,
-    "fetchedAt": "2026-12-31T17:25:30.232Z"
+    "fetchedAt": "2027-01-01T17:38:34.694Z"
   },
   "BMGU": {
     "price": 0.44,
@@ -109,7 +109,7 @@
     "gearing": 32.4,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 0.4444,
-    "fetchedAt": "2026-12-31T17:25:33.610Z"
+    "fetchedAt": "2027-01-01T17:38:38.225Z"
   },
   "A17U": {
     "price": 2.13,
@@ -137,7 +137,7 @@
     "gearing": 39.98,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 7.0093,
-    "fetchedAt": "2026-12-31T17:25:36.943Z"
+    "fetchedAt": "2027-01-01T17:38:41.656Z"
   },
   "HMN": {
     "price": 0.82,
@@ -165,7 +165,7 @@
     "gearing": 38.18,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 7.3494,
-    "fetchedAt": "2026-12-31T17:25:40.216Z"
+    "fetchedAt": "2027-01-01T17:38:45.149Z"
   },
   "AU8U": {
     "price": 0.565,
@@ -193,7 +193,7 @@
     "gearing": 37.6,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 8.2759,
-    "fetchedAt": "2026-12-31T17:25:43.494Z"
+    "fetchedAt": "2027-01-01T17:38:48.607Z"
   },
   "CY6U": {
     "price": 0.92,
@@ -221,7 +221,7 @@
     "gearing": 35.1,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 8.4043,
-    "fetchedAt": "2026-12-31T17:25:46.931Z"
+    "fetchedAt": "2027-01-01T17:38:52.136Z"
   },
   "C38U": {
     "price": 2.26,
@@ -249,7 +249,7 @@
     "gearing": 35.27,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 5.2863,
-    "fetchedAt": "2026-12-31T17:25:50.304Z"
+    "fetchedAt": "2027-01-01T17:38:55.596Z"
   },
   "J85": {
     "price": 0.63,
@@ -277,7 +277,7 @@
     "gearing": 39.93,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 7.8125,
-    "fetchedAt": "2026-12-31T17:25:53.621Z"
+    "fetchedAt": "2027-01-01T17:38:59.151Z"
   },
   "8C8U": {
     "price": 1.01,
@@ -305,7 +305,7 @@
     "gearing": null,
     "gearingAsAt": null,
     "yahooYield": 5.7843,
-    "fetchedAt": "2026-12-31T17:25:56.916Z"
+    "fetchedAt": "2027-01-01T17:39:02.706Z"
   },
   "DHLU": {
     "price": 0.42,
@@ -333,7 +333,7 @@
     "gearing": 45.51,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 9.2857,
-    "fetchedAt": "2026-12-31T17:26:00.278Z"
+    "fetchedAt": "2027-01-01T17:39:06.117Z"
   },
   "DCRU": {
     "price": 0.435,
@@ -361,7 +361,7 @@
     "gearing": 35.23,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 8.1818,
-    "fetchedAt": "2026-12-31T17:26:03.684Z"
+    "fetchedAt": "2027-01-01T17:39:09.665Z"
   },
   "MXNU": {
     "price": 0.27,
@@ -389,7 +389,7 @@
     "gearing": 34.26,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 11.1111,
-    "fetchedAt": "2026-12-31T17:26:07.126Z"
+    "fetchedAt": "2027-01-01T17:39:13.083Z"
   },
   "9A4U": {
     "price": 2.02,
@@ -417,7 +417,7 @@
     "gearing": 46.9,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 10.7767,
-    "fetchedAt": "2026-12-31T17:26:10.477Z"
+    "fetchedAt": "2027-01-01T17:39:16.496Z"
   },
   "Q5T": {
     "price": 0.48,
@@ -445,7 +445,7 @@
     "gearing": 29.43,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 7.4227,
-    "fetchedAt": "2026-12-31T17:26:13.826Z"
+    "fetchedAt": "2027-01-01T17:39:20.026Z"
   },
   "AW9U": {
     "price": 0.152,
@@ -473,7 +473,7 @@
     "gearing": 41.77,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 13.0719,
-    "fetchedAt": "2026-12-31T17:26:17.164Z"
+    "fetchedAt": "2027-01-01T17:39:23.524Z"
   },
   "J69U": {
     "price": 2.09,
@@ -501,7 +501,7 @@
     "gearing": 33.21,
     "gearingAsAt": "2026-09-30",
     "yahooYield": 5.8768,
-    "fetchedAt": "2026-12-31T17:26:20.592Z"
+    "fetchedAt": "2027-01-01T17:39:27.039Z"
   },
   "BUOU": {
     "price": 0.77,
@@ -529,7 +529,7 @@
     "gearing": 39.31,
     "gearingAsAt": "2026-09-30",
     "yahooYield": 7.4684,
-    "fetchedAt": "2026-12-31T17:26:23.998Z"
+    "fetchedAt": "2027-01-01T17:39:30.428Z"
   },
   "UD1U": {
     "price": 0.159,
@@ -543,13 +543,13 @@
     "fiftyTwoWeekHigh": 0.31,
     "volume": 32600,
     "shortName": "IREIT Global SGD",
-    "dpuTtm": 0.010316,
+    "dpuTtm": 0.0103088,
     "dpuFreq": 2,
     "dpuGrowth": null,
     "distributionStatus": null,
     "lastExDate": "2026-08-13",
     "payYears": 12,
-    "yield": 6.4881,
+    "yield": 6.4835,
     "dpuCheck": "above",
     "dpuTtmYahoo": 0.008,
     "nav": null,
@@ -557,7 +557,7 @@
     "gearing": 45.49,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 5.0314,
-    "fetchedAt": "2026-12-31T17:26:27.443Z"
+    "fetchedAt": "2027-01-01T17:39:33.906Z"
   },
   "AJBU": {
     "price": 2.04,
@@ -585,7 +585,7 @@
     "gearing": 34.74,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 5.3398,
-    "fetchedAt": "2026-12-31T17:26:30.871Z"
+    "fetchedAt": "2027-01-01T17:39:37.322Z"
   },
   "K71U": {
     "price": 0.815,
@@ -614,7 +614,7 @@
     "gearing": 37.65,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 6.1446,
-    "fetchedAt": "2026-12-31T17:26:34.358Z"
+    "fetchedAt": "2027-01-01T17:39:40.898Z"
   },
   "CMOU": {
     "price": 0.132,
@@ -628,13 +628,13 @@
     "fiftyTwoWeekHigh": 0.26,
     "volume": 21000,
     "shortName": "KOREReitUSD",
-    "dpuTtm": 0.0063464,
+    "dpuTtm": 0.0063454,
     "dpuFreq": 2,
     "dpuGrowth": null,
     "distributionStatus": "active",
     "lastExDate": "2026-08-04",
     "payYears": 1,
-    "yield": 4.8079,
+    "yield": 4.8071,
     "dpuCheck": "ok",
     "dpuTtmYahoo": 0.007,
     "nav": 0.699,
@@ -642,7 +642,7 @@
     "gearing": 43.97,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 5.303,
-    "fetchedAt": "2026-12-31T17:26:37.898Z"
+    "fetchedAt": "2027-01-01T17:39:44.425Z"
   },
   "JYEU": {
     "price": 0.595,
@@ -671,7 +671,7 @@
     "gearing": 38.36,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 6.2185,
-    "fetchedAt": "2026-12-31T17:26:41.193Z"
+    "fetchedAt": "2027-01-01T17:39:47.814Z"
   },
   "D5IU": {
     "price": 0.006,
@@ -699,7 +699,7 @@
     "gearing": 39.33,
     "gearingAsAt": "2026-06-30",
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:26:44.622Z"
+    "fetchedAt": "2027-01-01T17:39:51.389Z"
   },
   "BTOU": {
     "price": 0.034,
@@ -727,7 +727,7 @@
     "gearing": 55.1,
     "gearingAsAt": "2026-06-30",
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:26:48.057Z"
+    "fetchedAt": "2027-01-01T17:39:54.866Z"
   },
   "ME8U": {
     "price": 1.62,
@@ -755,7 +755,7 @@
     "gearing": 33.6,
     "gearingAsAt": "2026-09-30",
     "yahooYield": 7.4545,
-    "fetchedAt": "2026-12-31T17:26:51.479Z"
+    "fetchedAt": "2027-01-01T17:39:58.389Z"
   },
   "M44U": {
     "price": 1.01,
@@ -783,7 +783,7 @@
     "gearing": 37.59,
     "gearingAsAt": "2026-09-30",
     "yahooYield": 7.1569,
-    "fetchedAt": "2026-12-31T17:26:54.765Z"
+    "fetchedAt": "2027-01-01T17:40:01.878Z"
   },
   "N2IU": {
     "price": 1.12,
@@ -811,7 +811,7 @@
     "gearing": 37.51,
     "gearingAsAt": "2026-09-30",
     "yahooYield": 6.9912,
-    "fetchedAt": "2026-12-31T17:26:58.165Z"
+    "fetchedAt": "2027-01-01T17:40:05.370Z"
   },
   "NTDU": {
     "price": 0.905,
@@ -839,7 +839,7 @@
     "gearing": 29.62,
     "gearingAsAt": "2026-09-30",
     "yahooYield": 9.011,
-    "fetchedAt": "2026-12-31T17:27:01.538Z"
+    "fetchedAt": "2027-01-01T17:40:08.825Z"
   },
   "TS0U": {
     "price": 0.34,
@@ -867,7 +867,7 @@
     "gearing": 33.48,
     "gearingAsAt": "2025-12-31",
     "yahooYield": 7.1429,
-    "fetchedAt": "2026-12-31T17:27:04.931Z"
+    "fetchedAt": "2027-01-01T17:40:12.393Z"
   },
   "C2PU": {
     "price": 4.04,
@@ -895,7 +895,7 @@
     "gearing": 33.72,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 4.0196,
-    "fetchedAt": "2026-12-31T17:27:08.379Z"
+    "fetchedAt": "2027-01-01T17:40:15.857Z"
   },
   "OXMU": {
     "price": 0.091,
@@ -917,14 +917,14 @@
     "payYears": 7,
     "yield": null,
     "dpuCheck": "mismatch",
-    "dpuTtmCalc": 0.0073407,
+    "dpuTtmCalc": 0.0073392,
     "dpuTtmYahoo": 0.01,
     "nav": 0.525,
     "pb": 0.173,
     "gearing": 44.42,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 10.8696,
-    "fetchedAt": "2026-12-31T17:27:11.803Z"
+    "fetchedAt": "2027-01-01T17:40:19.479Z"
   },
   "CRPU": {
     "price": 0.615,
@@ -952,7 +952,7 @@
     "gearing": 25.56,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 10.3226,
-    "fetchedAt": "2026-12-31T17:27:15.115Z"
+    "fetchedAt": "2027-01-01T17:40:23.006Z"
   },
   "P40U": {
     "price": 0.465,
@@ -980,7 +980,7 @@
     "gearing": 35.66,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 7.8723,
-    "fetchedAt": "2026-12-31T17:27:18.478Z"
+    "fetchedAt": "2027-01-01T17:40:26.455Z"
   },
   "SET": {
     "price": 1.45,
@@ -996,7 +996,7 @@
     "shortName": "Stoneweg EUTrust EUR",
     "dpuTtm": 0.13479,
     "dpuFreq": 2,
-    "dpuGrowth": -3.44,
+    "dpuGrowth": -3.48,
     "distributionStatus": "active",
     "lastExDate": "2026-08-20",
     "payYears": 9,
@@ -1008,7 +1008,7 @@
     "gearing": 43.66,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 9.4558,
-    "fetchedAt": "2026-12-31T17:27:21.894Z"
+    "fetchedAt": "2027-01-01T17:40:29.866Z"
   },
   "T82U": {
     "price": 1.24,
@@ -1036,7 +1036,7 @@
     "gearing": 38.89,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 6.1417,
-    "fetchedAt": "2026-12-31T17:27:25.361Z"
+    "fetchedAt": "2027-01-01T17:40:33.437Z"
   },
   "UIBU": {
     "price": 0.74,
@@ -1064,7 +1064,7 @@
     "gearing": 36.5,
     "gearingAsAt": "2025-09-30",
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:27:28.643Z"
+    "fetchedAt": "2027-01-01T17:40:36.934Z"
   },
   "ODBU": {
     "price": 0.435,
@@ -1092,7 +1092,7 @@
     "gearing": 41.23,
     "gearingAsAt": "2026-06-30",
     "yahooYield": 10.2273,
-    "fetchedAt": "2026-12-31T17:27:32.035Z"
+    "fetchedAt": "2027-01-01T17:40:40.374Z"
   },
   "D05": {
     "price": 61.63,
@@ -1117,14 +1117,14 @@
     "dpuTtmYahoo": 2.64,
     "pe": 15.84,
     "yahooYield": 4.2774,
-    "fetchedAt": "2026-12-31T17:27:34.444Z"
+    "fetchedAt": "2027-01-01T17:40:42.854Z"
   },
   "O39": {
     "price": 24.89,
     "previousClose": 24.86,
     "change": 0.02999878,
     "changePercent": 0.12067087,
-    "marketCap": 111810600960,
+    "marketCap": 111810674688,
     "currency": "SGD",
     "financialCurrency": "SGD",
     "fiftyTwoWeekLow": 19.79,
@@ -1142,7 +1142,7 @@
     "dpuTtmYahoo": 0.89,
     "pe": 14.22,
     "yahooYield": 3.58,
-    "fetchedAt": "2026-12-31T17:27:36.851Z"
+    "fetchedAt": "2027-01-01T17:40:45.372Z"
   },
   "U11": {
     "price": 34.17,
@@ -1167,7 +1167,7 @@
     "dpuTtmYahoo": 1.59,
     "pe": 11.91,
     "yahooYield": 4.6369,
-    "fetchedAt": "2026-12-31T17:27:39.281Z"
+    "fetchedAt": "2027-01-01T17:40:47.860Z"
   },
   "Z74": {
     "price": 4.28,
@@ -1192,7 +1192,7 @@
     "dpuTtmYahoo": 0.193,
     "pe": 18.61,
     "yahooYield": 4.5199,
-    "fetchedAt": "2026-12-31T17:27:41.677Z"
+    "fetchedAt": "2027-01-01T17:40:50.336Z"
   },
   "G13": {
     "price": 0.545,
@@ -1217,7 +1217,7 @@
     "dpuTtmYahoo": 0.04,
     "pe": 18.17,
     "yahooYield": 7.2727,
-    "fetchedAt": "2026-12-31T17:27:44.080Z"
+    "fetchedAt": "2027-01-01T17:40:52.822Z"
   },
   "BS6": {
     "price": 4.61,
@@ -1243,7 +1243,7 @@
     "dpuTtmYahoo": 1.088,
     "pe": 10.02,
     "yahooYield": 23.4989,
-    "fetchedAt": "2026-12-31T17:27:46.479Z"
+    "fetchedAt": "2027-01-01T17:40:55.308Z"
   },
   "S63": {
     "price": 9.4,
@@ -1268,7 +1268,7 @@
     "dpuTtmYahoo": 0.19,
     "pe": 52.22,
     "yahooYield": 2.0364,
-    "fetchedAt": "2026-12-31T17:27:48.897Z"
+    "fetchedAt": "2027-01-01T17:40:57.785Z"
   },
   "BN4": {
     "price": 8.84,
@@ -1293,14 +1293,14 @@
     "dpuTtmYahoo": 0.34,
     "pe": 20.09,
     "yahooYield": 3.8418,
-    "fetchedAt": "2026-12-31T17:27:51.304Z"
+    "fetchedAt": "2027-01-01T17:41:00.290Z"
   },
   "J36": {
     "price": 60.96,
     "previousClose": 62.08,
     "change": -1.1200027,
     "changePercent": -1.804128,
-    "marketCap": 17784141824,
+    "marketCap": 17782134784,
     "currency": "USD",
     "financialCurrency": "USD",
     "fiftyTwoWeekLow": 52.85,
@@ -1318,7 +1318,7 @@
     "dpuTtmYahoo": 2.4,
     "pe": 16.08,
     "yahooYield": 3.866,
-    "fetchedAt": "2026-12-31T17:27:53.706Z"
+    "fetchedAt": "2027-01-01T17:41:02.780Z"
   },
   "S68": {
     "price": 20.66,
@@ -1343,7 +1343,7 @@
     "dpuTtmYahoo": 0.445,
     "pe": 31.3,
     "yahooYield": 2.1518,
-    "fetchedAt": "2026-12-31T17:27:56.108Z"
+    "fetchedAt": "2027-01-01T17:41:05.268Z"
   },
   "9CI": {
     "price": 2.22,
@@ -1368,7 +1368,7 @@
     "dpuTtmYahoo": 0.12,
     "pe": 55.5,
     "yahooYield": 5.3571,
-    "fetchedAt": "2026-12-31T17:27:58.513Z"
+    "fetchedAt": "2027-01-01T17:41:07.727Z"
   },
   "H78": {
     "price": 8.56,
@@ -1393,7 +1393,7 @@
     "dpuTtmYahoo": 0.27,
     "pe": 8.08,
     "yahooYield": 3.1178,
-    "fetchedAt": "2026-12-31T17:28:00.915Z"
+    "fetchedAt": "2027-01-01T17:41:10.228Z"
   },
   "C6L": {
     "price": 6.84,
@@ -1419,7 +1419,7 @@
     "dpuTtmYahoo": 0.24,
     "pe": 20.12,
     "yahooYield": 3.5242,
-    "fetchedAt": "2026-12-31T17:28:03.324Z"
+    "fetchedAt": "2027-01-01T17:41:12.735Z"
   },
   "U96": {
     "price": 6.51,
@@ -1444,7 +1444,7 @@
     "dpuTtmYahoo": 0.27,
     "pe": 19.73,
     "yahooYield": 4.1667,
-    "fetchedAt": "2026-12-31T17:28:05.730Z"
+    "fetchedAt": "2027-01-01T17:41:15.235Z"
   },
   "F34": {
     "price": 2.85,
@@ -1469,7 +1469,7 @@
     "dpuTtmYahoo": 0.116,
     "pe": 9.83,
     "yahooYield": 4.0418,
-    "fetchedAt": "2026-12-31T17:28:08.127Z"
+    "fetchedAt": "2027-01-01T17:41:17.710Z"
   },
   "ES3": {
     "price": 4.93,
@@ -1493,7 +1493,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:10.526Z"
+    "fetchedAt": "2027-01-01T17:41:20.184Z"
   },
   "G3B": {
     "price": 5.035,
@@ -1517,7 +1517,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:12.916Z"
+    "fetchedAt": "2027-01-01T17:41:22.651Z"
   },
   "GAB": {
     "price": 4.684,
@@ -1541,7 +1541,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:15.296Z"
+    "fetchedAt": "2027-01-01T17:41:25.108Z"
   },
   "O9A": {
     "price": 2.269,
@@ -1565,7 +1565,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:17.679Z"
+    "fetchedAt": "2027-01-01T17:41:27.570Z"
   },
   "S27": {
     "price": 730.35,
@@ -1589,7 +1589,7 @@
     "dpuCheck": "above",
     "dpuTtmYahoo": 5.662,
     "yahooYield": 0.7676,
-    "fetchedAt": "2026-12-31T17:28:20.077Z"
+    "fetchedAt": "2027-01-01T17:41:30.036Z"
   },
   "D07": {
     "price": 498.55,
@@ -1613,7 +1613,7 @@
     "dpuCheck": "above",
     "dpuTtmYahoo": 5.62,
     "yahooYield": 1.1141,
-    "fetchedAt": "2026-12-31T17:28:22.468Z"
+    "fetchedAt": "2027-01-01T17:41:32.504Z"
   },
   "XUS": {
     "price": 18.69,
@@ -1637,7 +1637,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:24.859Z"
+    "fetchedAt": "2027-01-01T17:41:34.964Z"
   },
   "EUS": {
     "price": 157.99,
@@ -1661,7 +1661,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:27.237Z"
+    "fetchedAt": "2027-01-01T17:41:37.475Z"
   },
   "XND": {
     "price": 83.96,
@@ -1685,7 +1685,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:29.627Z"
+    "fetchedAt": "2027-01-01T17:41:39.948Z"
   },
   "XWR": {
     "price": 201.04,
@@ -1709,7 +1709,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:32.011Z"
+    "fetchedAt": "2027-01-01T17:41:42.411Z"
   },
   "H1N": {
     "price": 18.79,
@@ -1733,7 +1733,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:34.393Z"
+    "fetchedAt": "2027-01-01T17:41:44.874Z"
   },
   "A93": {
     "price": 1.495,
@@ -1743,7 +1743,7 @@
     "marketCap": null,
     "currency": "SGD",
     "financialCurrency": null,
-    "fiftyTwoWeekLow": 1.26,
+    "fiftyTwoWeekLow": 1.271,
     "fiftyTwoWeekHigh": 1.949,
     "volume": 44644,
     "shortName": "Amova Asia exJC S$",
@@ -1757,7 +1757,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:36.772Z"
+    "fetchedAt": "2027-01-01T17:41:47.327Z"
   },
   "ICM": {
     "price": 1.716,
@@ -1781,7 +1781,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:39.202Z"
+    "fetchedAt": "2027-01-01T17:41:49.784Z"
   },
   "YLD": {
     "price": 1.404,
@@ -1805,7 +1805,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:41.583Z"
+    "fetchedAt": "2027-01-01T17:41:52.243Z"
   },
   "ESG": {
     "price": 1.233,
@@ -1829,7 +1829,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:43.966Z"
+    "fetchedAt": "2027-01-01T17:41:54.706Z"
   },
   "UPD": {
     "price": 0.947,
@@ -1853,7 +1853,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:46.348Z"
+    "fetchedAt": "2027-01-01T17:41:57.165Z"
   },
   "SQQ": {
     "price": 0.926,
@@ -1877,7 +1877,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:48.728Z"
+    "fetchedAt": "2027-01-01T17:41:59.630Z"
   },
   "LCS": {
     "price": 2.451,
@@ -1901,7 +1901,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:51.106Z"
+    "fetchedAt": "2027-01-01T17:42:02.086Z"
   },
   "SUN": {
     "price": 0.851,
@@ -1925,7 +1925,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:53.494Z"
+    "fetchedAt": "2027-01-01T17:42:04.545Z"
   },
   "SCY": {
     "price": 1.019,
@@ -1949,7 +1949,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:55.876Z"
+    "fetchedAt": "2027-01-01T17:42:07.013Z"
   },
   "CXT": {
     "price": 0.976,
@@ -1973,7 +1973,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:28:58.252Z"
+    "fetchedAt": "2027-01-01T17:42:09.469Z"
   },
   "CXS": {
     "price": 0.802,
@@ -1997,7 +1997,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:00.632Z"
+    "fetchedAt": "2027-01-01T17:42:11.987Z"
   },
   "JK8": {
     "price": 2.167,
@@ -2021,7 +2021,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:03.045Z"
+    "fetchedAt": "2027-01-01T17:42:14.451Z"
   },
   "YYY": {
     "price": 1.662,
@@ -2045,7 +2045,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:05.441Z"
+    "fetchedAt": "2027-01-01T17:42:16.910Z"
   },
   "HST": {
     "price": 0.573,
@@ -2069,7 +2069,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:07.820Z"
+    "fetchedAt": "2027-01-01T17:42:19.365Z"
   },
   "EVS": {
     "price": 0.407,
@@ -2093,7 +2093,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:10.195Z"
+    "fetchedAt": "2027-01-01T17:42:21.819Z"
   },
   "SRT": {
     "price": 0.662,
@@ -2117,7 +2117,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:12.580Z"
+    "fetchedAt": "2027-01-01T17:42:24.302Z"
   },
   "CFA": {
     "price": 0.734,
@@ -2141,7 +2141,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:14.977Z"
+    "fetchedAt": "2027-01-01T17:42:26.766Z"
   },
   "CLR": {
     "price": 0.74,
@@ -2165,7 +2165,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:17.361Z"
+    "fetchedAt": "2027-01-01T17:42:29.247Z"
   },
   "BYJ": {
     "price": 1.043,
@@ -2189,7 +2189,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:19.745Z"
+    "fetchedAt": "2027-01-01T17:42:31.711Z"
   },
   "GRN": {
     "price": 0.67,
@@ -2213,7 +2213,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:22.136Z"
+    "fetchedAt": "2027-01-01T17:42:34.174Z"
   },
   "A35": {
     "price": 1.115,
@@ -2237,7 +2237,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:24.531Z"
+    "fetchedAt": "2027-01-01T17:42:36.651Z"
   },
   "MBH": {
     "price": 0.993,
@@ -2261,7 +2261,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:26.919Z"
+    "fetchedAt": "2027-01-01T17:42:39.114Z"
   },
   "O9P": {
     "price": 6.3,
@@ -2285,7 +2285,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:29.308Z"
+    "fetchedAt": "2027-01-01T17:42:41.586Z"
   },
   "N6M": {
     "price": 9.37,
@@ -2309,7 +2309,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:31.697Z"
+    "fetchedAt": "2027-01-01T17:42:44.115Z"
   },
   "CYC": {
     "price": 13.88,
@@ -2333,7 +2333,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:34.077Z"
+    "fetchedAt": "2027-01-01T17:42:46.576Z"
   },
   "MMS": {
     "price": 103.484,
@@ -2357,7 +2357,7 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": null,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:36.460Z"
+    "fetchedAt": "2027-01-01T17:42:49.088Z"
   },
   "O87": {
     "price": 326.85,
@@ -2381,6 +2381,6 @@
     "dpuCheck": "unchecked",
     "dpuTtmYahoo": 0,
     "yahooYield": null,
-    "fetchedAt": "2026-12-31T17:29:38.850Z"
+    "fetchedAt": "2027-01-01T17:42:51.553Z"
   }
 }
